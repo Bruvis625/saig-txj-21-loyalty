@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>会员与复购 · 陶仙居</title>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js">
+</script>
+<body class="app21">
+<header>
+<strong>
+<i>陶</i>陶仙居　<span>会员与复购</span>
+</strong>
+<button id="themeToggle" type="button">深色模式</button>
+</header>
+<main inert>
+<div class="heading">
+<div>
+<h1>熟客名册</h1>
+<small>从第一次到店，看到下一次回头。</small>
+</div>
+<aside id="state" role="status">读取中…</aside>
+</div>
+<div role="status" id="note">
+</div>
+<div class="refine">
+<input id="lookupMember" type="search" placeholder="搜索会员昵称" oninput="segmentMembers()">
+<select id="segment" aria-label="顾客分组" onchange="segmentMembers()">
+<option>全部会员</option>
+<option>未消费</option>
+<option>首次消费</option>
+<option>复购顾客</option>
+<option>生日券可用</option>
+<option>积分满 100</option>
+<option>已订阅</option>
+<option>未订阅</option>
+<option>已订阅的首购客</option>
+</select>
+<output id="memberCount">
+</output>
+</div>
+<button id="returnFilter" onclick="$('lookupMember').value='';$('segment').selectedIndex=8;segmentMembers()">
+</button>
+<section id="stats" class="hero row">
+</section>
+<div class="grid">
+<div>
+<section class="stack">
+<h2>自愿加入</h2>
+<input id="nick" maxlength="12" placeholder="模拟昵称，请勿填写实名">
+<label>生日月份（选填） <select id="month">
+</select>
+</label>
+<label>到店提醒 <select id="channel">
+<option>不订阅</option>
+<option>站内信</option>
+<option>短信</option>
+</select>
+</label>
+<small>选择渠道即同意通过该渠道接收提醒，可随时退订。仅作演示，无外部消息。</small>
+<button class="primary" onclick="join()">同意并加入会员</button>
+</section>
+<section>
+<h2>会员列表</h2>
+<div id="people" class="stack">
+</div>
+</section>
+<button onclick="resetDemo()">恢复模拟会员</button>
+</div>
+<div id="detail">
+</div>
+</div>
+</main>
+<script src="app.js">
+</script>
+</body>
+</html>
