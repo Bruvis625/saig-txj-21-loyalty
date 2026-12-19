@@ -1,0 +1,7 @@
+2026-12-19 18:22:19
+GET https://txj.resgaokao.com/saig/21/ 200
+GET https://txj.resgaokao.com/saig/21/api/state 200
+PUT https://txj.resgaokao.com/saig/21/api/state 200
+GET https://txj.resgaokao.com/saig/21/ 200
+GET https://txj.resgaokao.com/saig/21/api/state 200
+PASS desktop service, mobile viewport, HTTPS, business flow and session isolation
